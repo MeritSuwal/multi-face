@@ -1,0 +1,5 @@
+path: /kaggle/working/wider-face/WIDER_FACE_YOLO # Base path
+train: train # Train path relative to base path
+val: valid # Validation path relative to base path
+nc: 1 # Number of classes
+# # Name of the class
